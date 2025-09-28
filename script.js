@@ -2,7 +2,7 @@
 
 class ExpenseTracker {
     constructor() {
-        this.apiUrl = 'http://localhost:8080/api/expenses';
+        this.apiUrl = 'https://expensetracker-production-1924.up.railway.app/api/expenses';
         this.expenses = [];
         this.filteredExpenses = [];
         this.isAscending = true;
@@ -665,4 +665,5 @@ function formatDate(dateString) {
         hour: '2-digit',
         minute: '2-digit'
     });
+
 }
